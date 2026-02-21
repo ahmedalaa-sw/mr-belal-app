@@ -1,24 +1,10 @@
 List<Map<String, dynamic>> ids = [
   {
-    "title":
-        "   and banna and apple and he ate fataa today mohamed is eting bread محمد سيد بياكل عيش",
-    "id": "wILNz55yRGA",
+    "title": " شرح أعداد التأكسد صف حادي عشر كيمياء الكويت الترم الثاني ",
+    "id": "tgCTlt55VY8",
   },
-  {"title": "Video 2", "id": "pujvJbq6va0"},
-  {"title": "اغنيه", "id": "VnTUGrkg68A"},
   {
-    "title":
-        "   and banna and apple and he ate fataa today mohamed is eting bread محمد سيد بياكل عيش",
-    "id": "wILNz55yRGA",
+    "title": "شرح كيمياء محتوى القصير الأول صف عاشر الكويت",
+    "id": "w2elSz4MHno",
   },
-  {"title": "Video 2", "id": "pujvJbq6va0"},
-  {"title": "اغنيه", "id": "VnTUGrkg68A"},
-
-  {
-    "title":
-        "   and banna and apple and he ate fataa today mohamed is eting bread محمد سيد بياكل عيش",
-    "id": "wILNz55yRGA",
-  },
-  {"title": "Video 2", "id": "pujvJbq6va0"},
-  {"title": "اغنيه", "id": "VnTUGrkg68A"},
 ];

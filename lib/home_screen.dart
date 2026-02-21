@@ -1,7 +1,8 @@
+import "package:belal/videoscreen.dart";
 import "package:flutter/material.dart";
 import "package:cached_network_image/cached_network_image.dart";
+import "package:flutter_screenutil/flutter_screenutil.dart";
 import "package:shimmer/shimmer.dart";
-import "package:youtube_player/videoscreen.dart";
 import "ids.dart";
 
 class HomeScreen extends StatelessWidget {
@@ -19,7 +20,7 @@ class HomeScreen extends StatelessWidget {
           final thumbnail = "https://img.youtube.com/vi/$videoId/0.jpg";
 
           return Padding(
-            padding: const EdgeInsets.all(12),
+            padding: EdgeInsets.all(12.w),
             child: GestureDetector(
               onTap: () {
                 Navigator.push(
@@ -39,7 +40,7 @@ class HomeScreen extends StatelessWidget {
                   Hero(
                     tag: videoId,
                     child: ClipRRect(
-                      borderRadius: BorderRadius.circular(16),
+                      borderRadius: BorderRadius.circular(16.r),
                       child: CachedNetworkImage(
                         imageUrl: thumbnail,
                         height: 200,
@@ -50,7 +51,7 @@ class HomeScreen extends StatelessWidget {
                         placeholder: (context, url) => Shimmer.fromColors(
                           baseColor: Colors.grey[300]!,
                           highlightColor: Colors.grey[100]!,
-                          child: Container(height: 200, color: Colors.white),
+                          child: Container(height: 200.h, color: Colors.white),
                         ),
 
                         /// لو حصل Error
@@ -61,11 +62,11 @@ class HomeScreen extends StatelessWidget {
                       ),
                     ),
                   ),
-                  const SizedBox(height: 8),
+                  SizedBox(height: 8.h),
                   Text(
                     title,
-                    style: const TextStyle(
-                      fontSize: 18,
+                    style: TextStyle(
+                      fontSize: 18.sp,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
